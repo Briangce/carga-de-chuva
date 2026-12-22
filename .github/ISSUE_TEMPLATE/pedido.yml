@@ -1,0 +1,14 @@
+name: Solicitar a edição integral
+description: Pedir uma cópia da edição offline com doze rotas por R$24
+title: "Interesse na edição integral de Carga de Chuva"
+body:
+  - type: checkboxes
+    id: edition
+    attributes:
+      label: Edição
+      options:
+        - label: Tenho interesse em uma cópia para uso pessoal por R$24.
+          required: true
+  - type: markdown
+    attributes:
+      value: "O pedido é público. Não inclua e-mail, telefone, dados de pagamento ou dados de terceiros no formulário."
